@@ -1,0 +1,2 @@
+2026-04-14 21:58:42,129 | ERROR | trading_bot | validation_error: Price is required for LIMIT orders.
+2026-04-14 21:59:11,818 | ERROR | trading_bot | client_setup_error: Missing API credentials. Set BINANCE_API_KEY and BINANCE_API_SECRET.
